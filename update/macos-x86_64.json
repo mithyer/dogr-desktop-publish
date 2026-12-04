@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "target": "macos-x86_64",
+  "version": "0.2.0",
+  "tag": "v0.2.0-macos-x86_64",
+  "commit": "a346b6d9141b676b58c88b6e8dd548ce91d5f0fc",
+  "published": "2026-12-04T03:54:33Z",
+  "zip": {
+    "name": "Dogr-0.2.0-a346b6d9141b-macos-x86_64.zip",
+    "size": 15419529,
+    "sha256": "534c43466a3a46f0b0cfebef6c302e3ea054fac681b1ae284816a1ed22976841"
+  },
+  "dmg": {
+    "name": "Dogr-0.2.0-a346b6d9141b-macos-x86_64.dmg",
+    "size": 17422863,
+    "sha256": "ece7417de95dffb934aff1b8da40ccd8cc6f4053144eb7ff9855111771ec4a37"
+  }
+}
