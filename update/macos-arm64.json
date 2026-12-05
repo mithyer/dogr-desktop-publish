@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "target": "macos-arm64",
-  "version": "0.2.0",
-  "tag": "v0.2.0-macos-arm64",
-  "commit": "a346b6d9141b676b58c88b6e8dd548ce91d5f0fc",
-  "published": "2026-12-04T03:54:15Z",
+  "version": "0.2.2",
+  "tag": "v0.2.2-macos-arm64",
+  "commit": "622875c074dfa80ab66d3ae7a6118e1592efe997",
+  "published": "2026-12-05T14:44:11Z",
   "zip": {
-    "name": "Dogr-0.2.0-a346b6d9141b-macos-arm64.zip",
-    "size": 14349437,
-    "sha256": "4ef5513de47b89ab214d0dd639d201d10d6a5e660df233c6f474dcc5ce1304b6"
+    "name": "Dogr-0.2.2-622875c074df-macos-arm64.zip",
+    "size": 14547655,
+    "sha256": "6fdc15e01c23049bebded055e07afa7e0cc4ae7c842dfcd821d122f5a50cac88"
   },
   "dmg": {
-    "name": "Dogr-0.2.0-a346b6d9141b-macos-arm64.dmg",
-    "size": 16151994,
-    "sha256": "f3345ab65dc17c38eaa114d174c7b7dbe88377d8f876f098f235a22818c9de42"
+    "name": "Dogr-0.2.2-622875c074df-macos-arm64.dmg",
+    "size": 16369332,
+    "sha256": "4aa92d74af375930d04e3a6b33e395d6b7851b666e10c3c886ca195e490e66f1"
   }
 }
