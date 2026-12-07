@@ -1,18 +1,32 @@
 {
   "schema": 1,
   "target": "macos-x86_64",
-  "version": "0.2.3",
-  "tag": "v0.2.3-macos-x86_64",
-  "commit": "7f7b988c100a2f017f390d5ec7da49cc3c961afe",
-  "published": "2026-12-07T01:21:58Z",
+  "version": "0.2.4",
+  "tag": "v0.2.4-macos-x86_64",
+  "commit": "33ce90c72d4889e246b5f3703e6313525c7eea17",
+  "published": "2026-12-07T01:54:42Z",
+  "summary": {
+    "en": "Update reminders can now show a short summary of what changed.",
+    "de": "Update-Hinweise können jetzt eine kurze Zusammenfassung der Änderungen anzeigen.",
+    "es": "Los avisos de actualización ahora pueden mostrar un breve resumen de los cambios.",
+    "ko": "이제 업데이트 알림에 변경 사항을 짧게 요약해 표시할 수 있습니다.",
+    "ja": "アップデート通知に変更内容の短い概要を表示できるようになりました。",
+    "zh": "更新提醒现在可以显示简要的更新说明。",
+    "zh-TW": "更新提醒現在可以顯示簡短的更新說明。",
+    "ru": "В уведомлении об обновлении теперь может быть краткое описание изменений.",
+    "it": "Gli avvisi di aggiornamento ora possono mostrare un breve riepilogo delle modifiche.",
+    "fr": "Les rappels de mise à jour peuvent désormais afficher un bref résumé des changements.",
+    "pt": "Os avisos de atualização agora podem mostrar um breve resumo das alterações.",
+    "tr": "Güncelleme bildirimleri artık değişikliklerin kısa bir özetini gösterebilir."
+  },
   "zip": {
-    "name": "Dogr-0.2.3-7f7b988c100a-macos-x86_64.zip",
-    "size": 15630659,
-    "sha256": "fa7d1ac69cb0afefdde098215960e05bfeedc84f92c1c0f4f27f0287a960fe6a"
+    "name": "Dogr-0.2.4-33ce90c72d48-macos-x86_64.zip",
+    "size": 15641361,
+    "sha256": "945539ab707f35b07f2efc33088b9554f0e8040d8ee5437ba19cec5d8d8a567f"
   },
   "dmg": {
-    "name": "Dogr-0.2.3-7f7b988c100a-macos-x86_64.dmg",
-    "size": 17653046,
-    "sha256": "b3ba8998e44b4ec641d44236b437dcfc74ad074f79cc98e3ae01c6684183b45e"
+    "name": "Dogr-0.2.4-33ce90c72d48-macos-x86_64.dmg",
+    "size": 17658566,
+    "sha256": "a7199d8634e9ae1d02b1210663984284804be45f69b90f361f5642ffbddc2c6e"
   }
 }
