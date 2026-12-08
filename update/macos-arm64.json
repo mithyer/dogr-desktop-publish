@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "target": "macos-arm64",
-  "version": "0.2.4",
-  "tag": "v0.2.4-macos-arm64",
-  "commit": "33ce90c72d4889e246b5f3703e6313525c7eea17",
-  "published": "2026-12-07T01:52:19Z",
+  "version": "0.2.5",
+  "tag": "v0.2.5-macos-arm64",
+  "commit": "08e033ddb58a2f94a02167ebdfc17945c24d880b",
+  "published": "2026-12-08T01:04:12Z",
   "summary": {
-    "en": "Update reminders can now show a short summary of what changed.",
-    "de": "Update-Hinweise können jetzt eine kurze Zusammenfassung der Änderungen anzeigen.",
-    "es": "Los avisos de actualización ahora pueden mostrar un breve resumen de los cambios.",
-    "ko": "이제 업데이트 알림에 변경 사항을 짧게 요약해 표시할 수 있습니다.",
-    "ja": "アップデート通知に変更内容の短い概要を表示できるようになりました。",
-    "zh": "更新提醒现在可以显示简要的更新说明。",
-    "zh-TW": "更新提醒現在可以顯示簡短的更新說明。",
-    "ru": "В уведомлении об обновлении теперь может быть краткое описание изменений.",
-    "it": "Gli avvisi di aggiornamento ora possono mostrare un breve riepilogo delle modifiche.",
-    "fr": "Les rappels de mise à jour peuvent désormais afficher un bref résumé des changements.",
-    "pt": "Os avisos de atualização agora podem mostrar um breve resumo das alterações.",
-    "tr": "Güncelleme bildirimleri artık değişikliklerin kısa bir özetini gösterebilir."
+    "en": "Cleaner workspace cards: stacked idle dots, fewer repeated details, and branch information shown on hover.",
+    "de": "Übersichtlichere Karten: gruppierte Ruhepunkte, weniger doppelte Angaben und Zweiginfos beim Darüberzeigen.",
+    "es": "Tarjetas más claras: puntos inactivos agrupados, menos datos repetidos y ramas al pasar el cursor.",
+    "ko": "유휴 상태 점을 모으고 중복 정보를 줄였습니다. 포인터를 올리면 브랜치와 자세한 정보가 표시됩니다.",
+    "ja": "待機中の点をまとめ、重複情報を削減。ポインターを重ねるとブランチや詳細を表示します。",
+    "zh": "工作区卡片更简洁：空闲状态点集中显示，减少重复信息，移入指针时显示分支和详情。",
+    "zh-TW": "工作區卡片更簡潔：閒置狀態點集中顯示，減少重複資訊，移入指標時顯示分支與詳情。",
+    "ru": "Карточки стали проще: точки бездействия сгруппированы, меньше повторов, ветка и детали видны при наведении.",
+    "it": "Schede più chiare: punti inattivi raggruppati, meno dati ripetuti e dettagli del ramo al passaggio del puntatore.",
+    "fr": "Cartes plus claires : points inactifs regroupés, moins de répétitions et branche visible au survol.",
+    "pt": "Cartões mais claros: pontos inativos agrupados, menos dados repetidos e detalhes do ramo ao passar o cursor.",
+    "tr": "Daha sade kartlar: boşta noktaları bir arada, daha az tekrar ve imleç üzerindeyken dal bilgileri."
   },
   "zip": {
-    "name": "Dogr-0.2.4-33ce90c72d48-macos-arm64.zip",
-    "size": 14559579,
-    "sha256": "17549190acf9b9150c6345c4bc589c97e1ed72323670a6bee9532936be540ead"
+    "name": "Dogr-0.2.5-08e033ddb58a-macos-arm64.zip",
+    "size": 14567279,
+    "sha256": "9767247b125adaac04f85ef8bc4175ea40b88c98c66714e8c78c258b29120ec2"
   },
   "dmg": {
-    "name": "Dogr-0.2.4-33ce90c72d48-macos-arm64.dmg",
-    "size": 16373132,
-    "sha256": "1a819f190c6e785021160f321180e8922413e36f65027cd1fd217b65062ea6b1"
+    "name": "Dogr-0.2.5-08e033ddb58a-macos-arm64.dmg",
+    "size": 16383709,
+    "sha256": "d208792fef915d7cf73c6cc9a4b27faef33ad24b74ea584cc0dabf87ad20f802"
   }
 }
