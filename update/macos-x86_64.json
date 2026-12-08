@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "target": "macos-x86_64",
-  "version": "0.2.5",
-  "tag": "v0.2.5-macos-x86_64",
-  "commit": "08e033ddb58a2f94a02167ebdfc17945c24d880b",
-  "published": "2026-12-08T01:06:22Z",
+  "version": "0.2.6",
+  "tag": "v0.2.6-macos-x86_64",
+  "commit": "fc4cfe889f4a35b780368322f0a8d9cb0a865a7a",
+  "published": "2026-12-08T06:06:41Z",
   "summary": {
-    "en": "Cleaner workspace cards: stacked idle dots, fewer repeated details, and branch information shown on hover.",
-    "de": "Übersichtlichere Karten: gruppierte Ruhepunkte, weniger doppelte Angaben und Zweiginfos beim Darüberzeigen.",
-    "es": "Tarjetas más claras: puntos inactivos agrupados, menos datos repetidos y ramas al pasar el cursor.",
-    "ko": "유휴 상태 점을 모으고 중복 정보를 줄였습니다. 포인터를 올리면 브랜치와 자세한 정보가 표시됩니다.",
-    "ja": "待機中の点をまとめ、重複情報を削減。ポインターを重ねるとブランチや詳細を表示します。",
-    "zh": "工作区卡片更简洁：空闲状态点集中显示，减少重复信息，移入指针时显示分支和详情。",
-    "zh-TW": "工作區卡片更簡潔：閒置狀態點集中顯示，減少重複資訊，移入指標時顯示分支與詳情。",
-    "ru": "Карточки стали проще: точки бездействия сгруппированы, меньше повторов, ветка и детали видны при наведении.",
-    "it": "Schede più chiare: punti inattivi raggruppati, meno dati ripetuti e dettagli del ramo al passaggio del puntatore.",
-    "fr": "Cartes plus claires : points inactifs regroupés, moins de répétitions et branche visible au survol.",
-    "pt": "Cartões mais claros: pontos inativos agrupados, menos dados repetidos e detalhes do ramo ao passar o cursor.",
-    "tr": "Daha sade kartlar: boşta noktaları bir arada, daha az tekrar ve imleç üzerindeyken dal bilgileri."
+    "en": "Branch hints float beside cards and rows, including folded cards. Idle dots now have matching borders.",
+    "de": "Branch-Hinweise schweben neben Karten und Zeilen, auch eingeklappten Karten. Gleiche Ränder für inaktive Punkte.",
+    "es": "La rama aparece junto a tarjetas y filas, incluso plegadas. Los puntos inactivos tienen bordes uniformes.",
+    "ko": "접힌 카드를 포함해 카드와 행 옆에 브랜치 힌트가 표시됩니다. 대기 상태 점의 테두리도 통일했습니다.",
+    "ja": "折りたたんだカードも含め、カードや行の横にブランチ情報を表示します。待機中の点の枠線も統一しました。",
+    "zh": "分支提示现在悬浮在卡片和条目旁，折叠卡片也能查看。空闲状态圆点的边框更加一致。",
+    "zh-TW": "分支提示現在懸浮在卡片和項目旁，摺疊卡片也能查看。閒置狀態圓點的邊框更加一致。",
+    "ru": "Ветку видно рядом с карточками и строками, даже у свёрнутых карточек. Границы точек ожидания теперь одинаковы.",
+    "it": "Il ramo appare accanto a schede e righe, anche alle schede chiuse. Bordi uniformi per i punti inattivi.",
+    "fr": "La branche s'affiche près des cartes et lignes, même repliées. Les points inactifs ont des bordures uniformes.",
+    "pt": "A branch aparece ao lado de cartões e linhas, inclusive cartões recolhidos. Bordas iguais nos pontos inativos.",
+    "tr": "Dal ipuçları, daraltılmış kartlar dahil kart ve satırların yanında görünür. Boştaki noktaların kenarları eşitlendi."
   },
   "zip": {
-    "name": "Dogr-0.2.5-08e033ddb58a-macos-x86_64.zip",
-    "size": 15664099,
-    "sha256": "27faa3d49a7658e9af0c54c085c8cf2faf6d062bb3499286776c3a2892e2c007"
+    "name": "Dogr-0.2.6-fc4cfe889f4a-macos-x86_64.zip",
+    "size": 15644677,
+    "sha256": "e4c130b93ed1222bd60364257b6b14782cc3cf7888e4d152aea3c422bd1289ce"
   },
   "dmg": {
-    "name": "Dogr-0.2.5-08e033ddb58a-macos-x86_64.dmg",
-    "size": 17687991,
-    "sha256": "6c7abc7a21cc75cbfeec6f3913d85a9f38cef8e3818521f9bce3a2d399378af2"
+    "name": "Dogr-0.2.6-fc4cfe889f4a-macos-x86_64.dmg",
+    "size": 17670540,
+    "sha256": "bc811303bdf0a0a564f35e372b84aa560437cac7f12aac8d1c10c6b89ea28061"
   }
 }
