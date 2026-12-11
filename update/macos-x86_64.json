@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "target": "macos-x86_64",
-  "version": "0.2.6",
-  "tag": "v0.2.6-macos-x86_64",
-  "commit": "fc4cfe889f4a35b780368322f0a8d9cb0a865a7a",
-  "published": "2026-12-08T06:06:41Z",
+  "version": "0.3.1",
+  "tag": "v0.3.1-macos-x86_64",
+  "commit": "617a5fbf7a82f9524ae41dfc545bf39fc91fa6ff",
+  "published": "2026-12-11T14:15:33Z",
   "summary": {
-    "en": "Branch hints float beside cards and rows, including folded cards. Idle dots now have matching borders.",
-    "de": "Branch-Hinweise schweben neben Karten und Zeilen, auch eingeklappten Karten. Gleiche Ränder für inaktive Punkte.",
-    "es": "La rama aparece junto a tarjetas y filas, incluso plegadas. Los puntos inactivos tienen bordes uniformes.",
-    "ko": "접힌 카드를 포함해 카드와 행 옆에 브랜치 힌트가 표시됩니다. 대기 상태 점의 테두리도 통일했습니다.",
-    "ja": "折りたたんだカードも含め、カードや行の横にブランチ情報を表示します。待機中の点の枠線も統一しました。",
-    "zh": "分支提示现在悬浮在卡片和条目旁，折叠卡片也能查看。空闲状态圆点的边框更加一致。",
-    "zh-TW": "分支提示現在懸浮在卡片和項目旁，摺疊卡片也能查看。閒置狀態圓點的邊框更加一致。",
-    "ru": "Ветку видно рядом с карточками и строками, даже у свёрнутых карточек. Границы точек ожидания теперь одинаковы.",
-    "it": "Il ramo appare accanto a schede e righe, anche alle schede chiuse. Bordi uniformi per i punti inattivi.",
-    "fr": "La branche s'affiche près des cartes et lignes, même repliées. Les points inactifs ont des bordures uniformes.",
-    "pt": "A branch aparece ao lado de cartões e linhas, inclusive cartões recolhidos. Bordas iguais nos pontos inativos.",
-    "tr": "Dal ipuçları, daraltılmış kartlar dahil kart ve satırların yanında görünür. Boştaki noktaların kenarları eşitlendi."
+    "en": "Dogr Desktop now runs on Linux, works with Rex servers and shows the pictures an agent reads.",
+    "de": "Dogr Desktop läuft jetzt unter Linux, arbeitet mit Rex-Servern und zeigt die Bilder, die ein Agent liest.",
+    "es": "Dogr Desktop ya funciona en Linux, admite servidores Rex y muestra las imágenes que lee un agente.",
+    "ko": "Dogr Desktop이 이제 Linux에서 실행되고, Rex 서버를 지원하며, 에이전트가 읽은 이미지를 보여 줍니다.",
+    "ja": "Dogr Desktop が Linux で動くようになり、Rex サーバーに対応し、エージェントが読んだ画像を表示します。",
+    "zh": "Dogr Desktop 现在能在 Linux 上运行，支持 Rex 服务器，还会显示智能体读取的图片。",
+    "zh-TW": "Dogr Desktop 現在可在 Linux 上執行，支援 Rex 伺服器，還會顯示 AI 代理讀取的圖片。",
+    "ru": "Dogr Desktop теперь работает в Linux, поддерживает серверы Rex и показывает изображения, которые читает агент.",
+    "it": "Dogr Desktop ora funziona su Linux, supporta i server Rex e mostra le immagini lette da un agente.",
+    "fr": "Dogr Desktop fonctionne désormais sous Linux, prend en charge les serveurs Rex et affiche les images lues par un agent.",
+    "pt": "O Dogr Desktop agora roda no Linux, funciona com servidores Rex e mostra as imagens que um agente lê.",
+    "tr": "Dogr Desktop artık Linux'ta çalışıyor, Rex sunucularını destekliyor ve bir ajanın okuduğu görselleri gösteriyor."
   },
   "zip": {
-    "name": "Dogr-0.2.6-fc4cfe889f4a-macos-x86_64.zip",
-    "size": 15644677,
-    "sha256": "e4c130b93ed1222bd60364257b6b14782cc3cf7888e4d152aea3c422bd1289ce"
+    "name": "Dogr-0.3.1-617a5fbf7a82-macos-x86_64.zip",
+    "size": 17478965,
+    "sha256": "ba77c3e5aa619d9a49114d0e9c41644711b448e9ac2237a0a0585481992e3e66"
   },
   "dmg": {
-    "name": "Dogr-0.2.6-fc4cfe889f4a-macos-x86_64.dmg",
-    "size": 17670540,
-    "sha256": "bc811303bdf0a0a564f35e372b84aa560437cac7f12aac8d1c10c6b89ea28061"
+    "name": "Dogr-0.3.1-617a5fbf7a82-macos-x86_64.dmg",
+    "size": 20685579,
+    "sha256": "ecb81d3318559003ba4f2ae5d83c6945ecfa409985fe9eba6027bf16cd7f0b00"
   }
 }
